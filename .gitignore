@@ -1,0 +1,5 @@
+# Ignore Python cache
+__pycache__/
+
+# Ignore generated index files
+index_dir/
