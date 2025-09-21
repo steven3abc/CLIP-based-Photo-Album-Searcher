@@ -1,0 +1,5 @@
+clip==1.0
+numpy==2.3.3
+Pillow==11.3.0
+torch==2.8.0+cu126
+tqdm==4.66.4
