@@ -1,11 +1,11 @@
 from pathlib import Path
 
 # === Paths ===
-ROOT_DIR = Path("G:/18")  # ← change to your dataset root directory
+ROOT_DIR = Path("/path/to/photo_albums")  # ← change to your dataset root directory
 INDEX_DIR = Path("./index_dir")
 
 # === CLIP model ===
-MODEL_NAME = "ViT-L/14@336px"
+MODEL_NAME = "ViT-B/32"   # CLIP model (try ViT-B/16 or ViT-L/14 for better accuracy)
 
 # === Filtering ===
 MIN_IMAGES_PER_DIR = 1
