@@ -77,6 +77,7 @@ Command-line interface:
 python retrieve.py
 ```
 
+![GUI Demo](./gui_demo.jpg)
 
 Enter a keyword → see Top-K matching albums with first image thumbnails, all in one scrollable window.
 
