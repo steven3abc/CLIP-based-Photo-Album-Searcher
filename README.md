@@ -53,9 +53,6 @@ MIN_IMAGES_PER_DIR = 1                   # Minimum number of images per folder t
 
 BATCH_SIZE = 64                          # Adjust based on VRAM
 NUM_WORKERS = 2                          # DataLoader workers (Windows: 2-6, Linux: up to half CPU cores)
-PREFETCH_FACTOR = 4                      # Prefetch batches per worker
-PIN_MEMORY = True
-USE_AMP = True                           # Enable CUDA mixed precision for speed
 ```
 
 ---
