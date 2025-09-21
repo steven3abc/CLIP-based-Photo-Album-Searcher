@@ -1,12 +1,12 @@
-# 📸 Photo Album Search  
-### *Image Dir Search*
+# 🖼️ Photo Album Searcher 
+### *Image Directory Search*
 
 Organize your photo collections into folders and search them with natural language keywords.  
 This project builds a CLIP-based vector index for each album (folder) and lets you find the most relevant ones using text queries — with thumbnails displayed in a single window.
 
 ---
 
-## ✨ Features
+## Features
 - **Album-level representation** – Each folder is summarized into a single embedding vector.
 - **Batch GPU encoding** – Uses `torch` DataLoader with mixed precision (AMP) for speed.
 - **Multi-core data loading** – Adjustable `NUM_WORKERS` and `prefetch_factor` for Windows/Linux.
@@ -15,7 +15,7 @@ This project builds a CLIP-based vector index for each album (folder) and lets y
 
 ---
 
-## 📦 Installation
+## Installation
 
 It's recommended to use a virtual environment:
 
@@ -39,7 +39,7 @@ pip install -r requirements.txt
 
 ---
 
-## ⚙️ Configuration (`config.py`)
+## Configuration (`config.py`)
 
 ```python
 from pathlib import Path
@@ -60,7 +60,7 @@ USE_AMP = True                           # Enable CUDA mixed precision for speed
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### 1️⃣ Build the Index
 ```bash
@@ -77,15 +77,12 @@ Command-line interface:
 python retrieve.py
 ```
 
-Graphical interface:
-```bash
-python retrieve_gui.py
-```
+
 Enter a keyword → see Top-K matching albums with first image thumbnails, all in one scrollable window.
 
 ---
 
-## 🔧 Tips for Performance
+## Tips for Performance
 
 - **8GB GPU:** `BATCH_SIZE=32~64`
 - **12GB+ GPU:** `BATCH_SIZE=64~128`
@@ -94,15 +91,11 @@ Enter a keyword → see Top-K matching albums with first image thumbnails, all i
 
 ---
 
-## 🧠 Vector Aggregation
+## Vector Aggregation
 
 By default, album vectors are computed using **mean pooling** (average of image embeddings).  
-Alternative methods (can be experimented with):
-- **Weighted mean** – Reduce outlier influence by weighting more consistent images.
-- **PCA first component** – Use the main direction of embeddings as album representation.
-- **Medoid** – Choose the most “central” image embedding as the representative.
 
 ---
 
-## 📜 License
-MIT License – Free to use, modify, and share.
+## License
+MIT License – see [LICENSE](./LICENSE) for details.
